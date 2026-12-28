@@ -1,0 +1,38 @@
+[
+    {
+        "name": "Laptop",
+        "price": 90000.0,
+        "quantity": 8,
+        "type": "Standard"
+    },
+    {
+        "name": "Mobile",
+        "price": 20000.0,
+        "quantity": 19,
+        "type": "Physical"
+    },
+    {
+        "name": "Power Bank",
+        "price": 4000.0,
+        "quantity": 0,
+        "type": "Standard"
+    },
+    {
+        "name": "Printer",
+        "price": 35000.0,
+        "quantity": 10,
+        "type": "Standard"
+    },
+    {
+        "name": "Speaker",
+        "price": 40000.0,
+        "quantity": 5,
+        "type": "Standard"
+    },
+    {
+        "name": "Mouse",
+        "price": 2000.0,
+        "quantity": 4,
+        "type": "Standard"
+    }
+]
